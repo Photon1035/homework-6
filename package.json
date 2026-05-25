@@ -1,0 +1,16 @@
+{
+  "name": "homework-6",
+  "version": "1.0.0",
+  "description": "Домашнє завдання: функції, стрілкові функції, гетери та сетери",
+  "main": "functions.js",
+  "type": "commonjs",
+  "scripts": {
+    "functions": "node functions.js",
+    "arrow": "node arrow-functions.js",
+    "getters": "node getter-setters.js",
+    "start": "node functions.js"
+  },
+  "keywords": ["javascript", "functions", "arrow-functions", "getters", "setters"],
+  "author": "Khrystyna Prykhodchenko",
+  "license": "MIT"
+}
